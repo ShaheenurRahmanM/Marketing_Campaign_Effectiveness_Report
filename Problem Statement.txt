@@ -1,0 +1,23 @@
+Power BI
+Marketing Campaign Effectiveness
+
+Problem Statement
+The marketing team runs campaigns across Email, Social Media, TV, and Search Ads. Although marketing spend is increasing, management is unsure whether campaigns are delivering a good return on investment (ROI).
+
+The leadership team wants to know:
+• Which channels generate the highest revenue
+• Which campaigns underperform
+• How efficiently marketing money is spent
+
+You are responsible for building a campaign performance analytics solution to support smarter marketing investments.
+
+Questions:
+• Identify missing or inconsistent marketing data.
+• Which marketing channels generate the highest revenue?
+• Calculate ROI for each campaign using DAX.
+• Analyze conversion rates across channels.
+• Perform univariate analysis on campaign spend.
+• Identify underperforming campaigns.
+• Design a campaign performance dashboard.
+• Which channels should receive increased investment?
+• How can insights improve future marketing strategy?
